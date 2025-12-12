@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[user]
+	email = dev-bot@northpole.local
+	name = AutoDev
+[lfs]
+	repositoryformatversion = 0
